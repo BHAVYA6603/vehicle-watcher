@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vehicle Watcher — GSM &amp; GPS Theft Alert Console</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Vehicle Watcher</h1>
+      <p>GSM &amp; GPS Real-Time Theft Alert &amp; Remote Immobilization</p>
+    </div>
+    <div class="actions">
+      <button id="sim-theft-btn" class="btn-warn">Simulate Theft Event</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <article class="card">
+        <span class="label">GPS Coordinates</span>
+        <strong id="coords">--</strong>
+        <small id="speed">Speed: -- km/h</small>
+      </article>
+      <article class="card">
+        <span class="label">Security Status</span>
+        <strong id="alert-type">--</strong>
+        <small id="sms-preview">SMS: --</small>
+      </article>
+      <article class="card">
+        <span class="label">Engine Immobilizer</span>
+        <strong id="immob-state">--</strong>
+        <div class="cmd-row">
+          <input id="passkey" type="password" placeholder="Passkey (4829)" value="4829" />
+          <button id="lock-btn" class="btn-danger">LOCK</button>
+          <button id="unlock-btn" class="btn-ok">UNLOCK</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>GPS &amp; GSM Theft Alert Log</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Time (UTC)</th>
+            <th>Alert</th>
+            <th>Lat / Lon</th>
+            <th>Speed</th>
+            <th>Immobilized</th>
+            <th>GSM SMS Payload</th>
+          </tr>
+        </thead>
+        <tbody id="log-body"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
