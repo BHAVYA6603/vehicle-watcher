@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+tracker/data/
+*.vvp
+*.vcd
+.Xil/
+vivado*.jou
+vivado*.log
+.DS_Store
+Thumbs.db
+*.log
